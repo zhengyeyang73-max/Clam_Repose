@@ -1,0 +1,1136 @@
+{
+  "schema": 1,
+  "generated": "2026-12-12",
+  "game": "clam_repose prototype",
+  "logical_resolution": [
+    256,
+    224
+  ],
+  "tile_px": 16,
+  "style": "16-bit SFC JRPG pixel art (homage), 3/4 top-down, unified dark outline #2B2130, light from upper-left",
+  "png_mode": "rgba",
+  "transparent_rule": "alpha is binary: 0 = fully transparent, 255 = opaque; no semi-transparent pixels",
+  "palette_size": 45,
+  "palette_limit": 48,
+  "palette": [
+    {
+      "index": 0,
+      "key": "ink",
+      "name": "outline 深紫黑描边",
+      "hex": "#2B2130"
+    },
+    {
+      "index": 1,
+      "key": "grass_deep",
+      "name": "草·深影",
+      "hex": "#14502C"
+    },
+    {
+      "index": 2,
+      "key": "grass_dark",
+      "name": "草·暗部",
+      "hex": "#1E6A38"
+    },
+    {
+      "index": 3,
+      "key": "grass_base",
+      "name": "草·固有色",
+      "hex": "#3E9A4A"
+    },
+    {
+      "index": 4,
+      "key": "grass_light",
+      "name": "草·亮部",
+      "hex": "#74C05A"
+    },
+    {
+      "index": 5,
+      "key": "grass_pale",
+      "name": "草·高光/小花",
+      "hex": "#B4DC80"
+    },
+    {
+      "index": 6,
+      "key": "brown_deep",
+      "name": "土/木·深影",
+      "hex": "#4E3018"
+    },
+    {
+      "index": 7,
+      "key": "brown_dark",
+      "name": "土/木·暗部",
+      "hex": "#7A4A26"
+    },
+    {
+      "index": 8,
+      "key": "brown_base",
+      "name": "土·固有色/铜暗部",
+      "hex": "#A86A38"
+    },
+    {
+      "index": 9,
+      "key": "brown_light",
+      "name": "土·亮部/铜",
+      "hex": "#C9925A"
+    },
+    {
+      "index": 10,
+      "key": "brown_pale",
+      "name": "沙·高光/铜亮部",
+      "hex": "#E8C088"
+    },
+    {
+      "index": 11,
+      "key": "water_deep",
+      "name": "水·深",
+      "hex": "#1C4E8C"
+    },
+    {
+      "index": 12,
+      "key": "water_base",
+      "name": "水·固有色",
+      "hex": "#2E78BC"
+    },
+    {
+      "index": 13,
+      "key": "water_light",
+      "name": "水·亮部",
+      "hex": "#5AA8DC"
+    },
+    {
+      "index": 14,
+      "key": "water_foam",
+      "name": "水·浪花",
+      "hex": "#BCE6F2"
+    },
+    {
+      "index": 15,
+      "key": "rock_dark",
+      "name": "岩·暗部",
+      "hex": "#3E3A4C"
+    },
+    {
+      "index": 16,
+      "key": "rock_base",
+      "name": "岩·固有色",
+      "hex": "#6E6A7C"
+    },
+    {
+      "index": 17,
+      "key": "rock_light",
+      "name": "岩·亮部",
+      "hex": "#9E9AAE"
+    },
+    {
+      "index": 18,
+      "key": "rock_pale",
+      "name": "岩·高光",
+      "hex": "#C8C4D2"
+    },
+    {
+      "index": 19,
+      "key": "leaf_deep",
+      "name": "树冠·最深影",
+      "hex": "#0E4026"
+    },
+    {
+      "index": 20,
+      "key": "imp_deep",
+      "name": "帝国蓝·深",
+      "hex": "#182A5E"
+    },
+    {
+      "index": 21,
+      "key": "imp_base",
+      "name": "帝国蓝·固有色",
+      "hex": "#2C4CA0"
+    },
+    {
+      "index": 22,
+      "key": "imp_light",
+      "name": "帝国蓝·亮部",
+      "hex": "#5278D0"
+    },
+    {
+      "index": 23,
+      "key": "imp_pale",
+      "name": "帝国蓝·高光",
+      "hex": "#A8BCE8"
+    },
+    {
+      "index": 24,
+      "key": "gold_dark",
+      "name": "金·暗部",
+      "hex": "#8C5E14"
+    },
+    {
+      "index": 25,
+      "key": "gold_base",
+      "name": "金·固有色",
+      "hex": "#D89A24"
+    },
+    {
+      "index": 26,
+      "key": "gold_light",
+      "name": "金·亮部",
+      "hex": "#F4CC58"
+    },
+    {
+      "index": 27,
+      "key": "gold_pale",
+      "name": "金·高光",
+      "hex": "#FCEC9C"
+    },
+    {
+      "index": 28,
+      "key": "white_shade",
+      "name": "白瓷·暗部",
+      "hex": "#9AA4BC"
+    },
+    {
+      "index": 29,
+      "key": "white_base",
+      "name": "白瓷·固有色",
+      "hex": "#CDD6E2"
+    },
+    {
+      "index": 30,
+      "key": "white_light",
+      "name": "白瓷·高光",
+      "hex": "#EEF2F6"
+    },
+    {
+      "index": 31,
+      "key": "skin_shade",
+      "name": "肤色·暗部",
+      "hex": "#A86844"
+    },
+    {
+      "index": 32,
+      "key": "skin_base",
+      "name": "肤色·固有色",
+      "hex": "#E0A878"
+    },
+    {
+      "index": 33,
+      "key": "skin_light",
+      "name": "肤色·高光",
+      "hex": "#F8D0A8"
+    },
+    {
+      "index": 34,
+      "key": "steel_dark",
+      "name": "钢·暗部",
+      "hex": "#444A5A"
+    },
+    {
+      "index": 35,
+      "key": "steel_base",
+      "name": "钢·固有色",
+      "hex": "#8894AC"
+    },
+    {
+      "index": 36,
+      "key": "steel_light",
+      "name": "钢·亮部",
+      "hex": "#C8D0DC"
+    },
+    {
+      "index": 37,
+      "key": "purp_deep",
+      "name": "敌·紫·深",
+      "hex": "#3E1A70"
+    },
+    {
+      "index": 38,
+      "key": "purp_base",
+      "name": "敌·紫·固有色",
+      "hex": "#7633EB"
+    },
+    {
+      "index": 39,
+      "key": "purp_light",
+      "name": "敌·紫·亮部",
+      "hex": "#A870F0"
+    },
+    {
+      "index": 40,
+      "key": "purp_pale",
+      "name": "敌·紫·高光",
+      "hex": "#D4B4FA"
+    },
+    {
+      "index": 41,
+      "key": "red_dark",
+      "name": "敌·红·暗部",
+      "hex": "#7A1830"
+    },
+    {
+      "index": 42,
+      "key": "red_base",
+      "name": "敌·红·固有色",
+      "hex": "#D8385A"
+    },
+    {
+      "index": 43,
+      "key": "ui_navy",
+      "name": "UI 窗口·最深蓝",
+      "hex": "#0E1440"
+    },
+    {
+      "index": 44,
+      "key": "ui_blue",
+      "name": "UI 窗口·蓝",
+      "hex": "#20388C"
+    }
+  ],
+  "stray_specks": [],
+  "variant_rule": "optional: base tile alone is valid; pick by cell-coordinate hash (grass 50% base / 25% _2 / 25% _3, water 50/50); tile_grass_2/_3 are spatial variants, NOT animation frames; tile_water_2 doubles as water frame 2",
+  "review_pages": [
+    "sheet_1_terrain.png",
+    "sheet_2_buildings.png",
+    "sheet_3_units_ui.png",
+    "proof_variants.png",
+    "panel_9slice_proof.png",
+    "proof_seam.png",
+    "font_12px_x6.png",
+    "sheet_x8.png (5496x1613, too large for some viewers)"
+  ],
+  "font": {
+    "file": "ark-pixel-12px-proportional-zh_hans.ttf",
+    "exists": true,
+    "render_size": [
+      246,
+      36
+    ],
+    "font_height": 16,
+    "line_height": 16,
+    "antialias": false,
+    "alpha_values": [
+      0,
+      255
+    ],
+    "crisp_1bit": true
+  },
+  "assets": {
+    "tile_grass": {
+      "file": "tile_grass.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "c233f50884433f5f8c23f2e9d5616205c47a2def550596d7960e61c08b3eefab",
+      "colors_used": 2,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": true,
+      "blocking": false,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "代码内手绘像素图案；外圈恒为基色，同族图块任意混铺无缝"
+    },
+    "tile_grass_2": {
+      "file": "tile_grass_2.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "7ae78ed710ae950789fede356fd7a35c942ae237802f1acece0806961cfd2e87",
+      "colors_used": 3,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": true,
+      "blocking": false,
+      "status": "pass",
+      "optional": true,
+      "variant_of": "tile_grass",
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "代码内手绘像素图案；外圈恒为基色，同族图块任意混铺无缝；空间变体，不是动画帧：草痕布局不同，带 2 粒草·高光点；按格子坐标哈希与基础图混铺。"
+    },
+    "tile_grass_3": {
+      "file": "tile_grass_3.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "d41c4ffaab0d554f25aee17473a468ef5ae2a55c223bee3c832ecfd40b01c1a0",
+      "colors_used": 4,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": true,
+      "blocking": false,
+      "status": "pass",
+      "optional": true,
+      "variant_of": "tile_grass",
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "代码内手绘像素图案；外圈恒为基色，同族图块任意混铺无缝；空间变体，不是动画帧：左上一簇三叶草簇（含 1 粒草·深影），其余草痕错位；请勿对草地做帧动画。"
+    },
+    "tile_dirt": {
+      "file": "tile_dirt.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "b4329069b96ccb3ccfc61c960131e6403cb9ffaa6276f8908758d71513a0a4c8",
+      "colors_used": 3,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": true,
+      "blocking": false,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "原生密度裁窗 + 基色包边（不融合，保持草丛/碎石锐度）"
+    },
+    "tile_forest": {
+      "file": "tile_forest.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "8127871595b94312edae64324930cbe1d2bee8d8355a95574ed53c6bbfcdc87c",
+      "colors_used": 8,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": false,
+      "blocking": true,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 14.21,
+        "y": 14.38
+      },
+      "notes": "四向周期交叉融合（32x32 -> 16x16）"
+    },
+    "tile_rock": {
+      "file": "tile_rock.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "6679e22232bea489d3f002efaaa355a231868b1a1d7bf6b983ba1fe7a1f5368f",
+      "colors_used": 6,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": false,
+      "blocking": true,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 13.46,
+        "y": 19.54
+      },
+      "notes": "四向周期交叉融合（32x32 -> 16x16）"
+    },
+    "tile_water": {
+      "file": "tile_water.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "9a43317bd260723b125f1284b428c33150a6a01f5d2096d9dc870a8e92a39942",
+      "colors_used": 4,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": false,
+      "blocking": true,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "代码内手绘像素图案；外圈恒为基色，同族图块任意混铺无缝"
+    },
+    "tile_water_2": {
+      "file": "tile_water_2.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "96a32ac67a2b29a6e2b428c7761c1d21592348ad479aca9b73e9d0e6efa5b919",
+      "colors_used": 4,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": false,
+      "blocking": true,
+      "status": "pass",
+      "optional": true,
+      "variant_of": "tile_water",
+      "seamless": true,
+      "seam_energy": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "notes": "代码内手绘像素图案；外圈恒为基色，同族图块任意混铺无缝；既是水面的第二帧动画（与 tile_water 交替，浪头错位），也可当空间变体与 tile_water 混铺。"
+    },
+    "tile_ore": {
+      "file": "tile_ore.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "769381475cdcf824c465e08afeca4e3c9c4ba7514e9e0a1762c3430c98d5470d",
+      "colors_used": 17,
+      "category": "terrain",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": false,
+      "blocking": true,
+      "status": "pass",
+      "optional": false,
+      "variant_of": null,
+      "seamless": true,
+      "seam_energy": {
+        "x": 24.08,
+        "y": 16.83
+      },
+      "notes": "四向周期交叉融合（32x32 -> 16x16）"
+    },
+    "bld_hq": {
+      "file": "bld_hq.png",
+      "size": [
+        48,
+        64
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "c3545f1f280a83b654e1d7b6552a4a3e662a58df71cd822b297c04369250c830",
+      "colors_used": 27,
+      "category": "building",
+      "footprint": [
+        3,
+        3
+      ],
+      "overhang_px": 16,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        -16
+      ],
+      "content_bbox": [
+        0,
+        1,
+        48,
+        64
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "塔尖金徽在 48x64 下仅剩 1px（细特征被描边统一吞并），帝国徽记主要读自门侧星徽旗。"
+    },
+    "bld_lumber": {
+      "file": "bld_lumber.png",
+      "size": [
+        32,
+        32
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "1bcd367f49b7231ca4d80d5e8cd8b4c38e272b125a18796e58a176fa94a134b3",
+      "colors_used": 15,
+      "category": "building",
+      "footprint": [
+        2,
+        2
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "content_bbox": [
+        0,
+        0,
+        32,
+        32
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": ""
+    },
+    "bld_mine": {
+      "file": "bld_mine.png",
+      "size": [
+        32,
+        32
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "97fec42516201899f28b5fd1a66c118a52a1a8da3808ba88a24941c7365a034f",
+      "colors_used": 20,
+      "category": "building",
+      "footprint": [
+        2,
+        2
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "content_bbox": [
+        0,
+        2,
+        32,
+        32
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "内容高 30px，底边对齐占地底边，上方留空。"
+    },
+    "bld_barracks": {
+      "file": "bld_barracks.png",
+      "size": [
+        32,
+        32
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "62c35bd8b97960464d232debe6a3d44c369392cb95c5a263587230b0cdb45eee",
+      "colors_used": 25,
+      "category": "building",
+      "footprint": [
+        2,
+        2
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "content_bbox": [
+        0,
+        3,
+        31,
+        32
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "内容高 29px，底边对齐占地底边，上方留空。"
+    },
+    "bld_tower": {
+      "file": "bld_tower.png",
+      "size": [
+        16,
+        32
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "84d73387ef027f1ace3005157dd9cb27008800af9926878bfd656701a513d9e1",
+      "colors_used": 16,
+      "category": "building",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 16,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        -16
+      ],
+      "content_bbox": [
+        2,
+        0,
+        14,
+        32
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "内容宽 12px（原图为瘦塔），在 16px 画布内水平居中。"
+    },
+    "unit_soldier": {
+      "file": "unit_soldier.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "3a1ada5876e42cf66c7c1998940c0107ffca3bf4b2400eb3a3a577d977524910",
+      "colors_used": 17,
+      "category": "unit",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "content_bbox": [
+        1,
+        0,
+        14,
+        16
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": ""
+    },
+    "enemy_raider": {
+      "file": "enemy_raider.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "7978d93d0aa16414f224dd9f6aa48ad7581713ec42cdcfe0e01a1d8961107cf5",
+      "colors_used": 11,
+      "category": "enemy",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "content_bbox": [
+        1,
+        0,
+        15,
+        16
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": ""
+    },
+    "enemy_brute": {
+      "file": "enemy_brute.png",
+      "size": [
+        24,
+        24
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "f8410b751a4c5405b8541459a3001ee1f944f82876cb54010f8e3aab83f22162",
+      "colors_used": 14,
+      "category": "enemy",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        -4,
+        -8
+      ],
+      "content_bbox": [
+        0,
+        1,
+        24,
+        24
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": ""
+    },
+    "enemy_elite": {
+      "file": "enemy_elite.png",
+      "size": [
+        32,
+        32
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "27be2396f02608c8d975ff8b63fbfd3021cbb87d856a0fdc32bf804d27861c11",
+      "colors_used": 16,
+      "category": "enemy",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "bottom-centre of footprint",
+      "blit_offset": [
+        -8,
+        -16
+      ],
+      "content_bbox": [
+        3,
+        0,
+        28,
+        32
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": ""
+    },
+    "ui_cursor": {
+      "file": "ui_cursor.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "17a9ae4edbac25fa0c36de13b7006b20ceef8b7fb6b8ba9083b0bfc8387157ad",
+      "colors_used": 2,
+      "category": "ui",
+      "footprint": [
+        1,
+        1
+      ],
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "top-left of cell",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "四角白色直角括号 + 朝内侧的深色投影，程序化绘制，任何地形上均可读。"
+    },
+    "icon_wood": {
+      "file": "icon_wood.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "01d95dba131e11e59f8e1991f809010d75105018828fb927d9905a9efb283a18",
+      "colors_used": 8,
+      "category": "ui",
+      "footprint": null,
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "从三图标合图中按连通域切出后降采样。"
+    },
+    "icon_ore": {
+      "file": "icon_ore.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "a4c37f6414b36eed3508c8e059b51115e241c0a8243bb25679e816e8437337e9",
+      "colors_used": 19,
+      "category": "ui",
+      "footprint": null,
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "从三图标合图中按连通域切出后降采样。"
+    },
+    "icon_soldier": {
+      "file": "icon_soldier.png",
+      "size": [
+        16,
+        16
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "3ab98b982d381da3a26e1911766e9d76a4dd431d7b69c7dc9b47ae6a74d350f6",
+      "colors_used": 21,
+      "category": "ui",
+      "footprint": null,
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "从三图标合图中按连通域切出后降采样。"
+    },
+    "ui_panel": {
+      "file": "ui_panel.png",
+      "size": [
+        48,
+        48
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "118ee66c4b456ee7007cc4c9fc64dc486fd83eff1bcba4f661f73c43716e73a1",
+      "colors_used": 13,
+      "category": "ui",
+      "footprint": null,
+      "overhang_px": 0,
+      "transparent": false,
+      "frames": 1,
+      "anchor": "top-left",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "nine_slice": {
+        "border": 8,
+        "corners": 8,
+        "border_rings": 3,
+        "interior": "flat vertical bands: imp_deep (top) / ui_blue / imp_base (bottom)",
+        "proof_sizes": [
+          [
+            240,
+            120
+          ],
+          [
+            128,
+            48
+          ],
+          [
+            96,
+            40
+          ],
+          [
+            200,
+            64
+          ],
+          [
+            61,
+            37
+          ],
+          [
+            37,
+            61
+          ],
+          [
+            48,
+            48
+          ],
+          [
+            260,
+            16
+          ],
+          [
+            16,
+            16
+          ]
+        ],
+        "proof_matches_pygame": true
+      },
+      "notes": "不透明整块窗口；切边 8px（四角 8x8 固定，中段拉伸）。外三圈描边已沿边取众数统一；内部由斜向渐变改为上深下浅的横向色带，任意拉伸不出斜向锯齿。"
+    },
+    "ui_title_logo": {
+      "file": "ui_title_logo.png",
+      "size": [
+        95,
+        48
+      ],
+      "png": "rgba",
+      "roundtrip_ok": true,
+      "sha256": "499b1bb399594638b9db2669df01ee784d3cf2adb8a6764d9c49def8c93920f3",
+      "colors_used": 29,
+      "category": "ui",
+      "footprint": null,
+      "overhang_px": 0,
+      "transparent": true,
+      "frames": 1,
+      "anchor": "centre",
+      "blit_offset": [
+        0,
+        0
+      ],
+      "passable": null,
+      "blocking": null,
+      "status": "pass",
+      "notes": "不含文字；按原图 2:1 比例裁成 95x48（契约上限 192x48）。"
+    }
+  }
+}

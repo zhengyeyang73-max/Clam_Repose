@@ -1,0 +1,7 @@
+Ark Pixel Font (方舟像素字体) - 12px proportional, Simplified Chinese
+Repository: https://github.com/TakWolf/ark-pixel-font
+Release: 2026.11.10
+Archive: ark-pixel-font-12px-proportional-ttf-v2026.11.10.zip
+Archive SHA-256: 8c53c99ef8fa30f62d9b35bdb02532748cc098a1ccf4e9695ce4a9201379cb51
+Licence: SIL Open Font License 1.1 (see LICENSE-OFL.txt)
+Downloaded 2026-12-12 by tools/pixel/fetch_font.py (digest verified against the GitHub API).

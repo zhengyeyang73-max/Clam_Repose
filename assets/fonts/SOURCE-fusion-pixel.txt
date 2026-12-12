@@ -1,0 +1,9 @@
+fusion-pixel-12px-proportional-zh_hans.ttf - 12px proportional, Simplified Chinese (unmodified upstream file)
+Repository: https://github.com/TakWolf/fusion-pixel-font
+Release: 2026.11.10 (published 2026-11-09T20:53:07Z)
+Archive: fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip
+Archive SHA-256: aa6b4da3f80d95af45f41d74b37db0fa3a832d7f428adeb7234b4758d50bbae9
+Font file SHA-256: 7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e
+Licence: SIL Open Font License 1.1; the upstream licence text and the licences of the
+components it was stitched from are stored next to the font (see the files written above).
+Fetched by tools/font/fetch_font.py; archive size and digest verified against the GitHub API.
